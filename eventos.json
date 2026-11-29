@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-28T13:33:10-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-11-29T07:31:35-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -1980,6 +1980,25 @@
       "organizador": "Sindmóveis",
       "potencial": "Médio",
       "glp": "fabricantes de móveis e estofados: estufas de secagem de madeira e cura de pintura e verniz"
+    },
+    {
+      "id": "nn-logistica-2026",
+      "nome": "NN Logística 2026 – Feira da Indústria Naval e Logística Fluvial",
+      "tipo": "Feira",
+      "segmentos": [
+        "Logística e empilhadeiras"
+      ],
+      "inicio": "2026-04-22",
+      "fim": "2026-04-24",
+      "cidade": "Manaus",
+      "uf": "AM",
+      "local": "Centro de Convenções da Amazônia Vasco Vasques",
+      "preco": "Consulte no site oficial",
+      "gratuito": false,
+      "link": "https://nnlogistica.com.br",
+      "organizador": "NN Logística (David Semeghini)",
+      "potencial": "Médio",
+      "glp": "estaleiros e operadores portuários fluviais: oxicorte a GLP e empilhadeiras em terminais"
     },
     {
       "id": "nn-logistica-2027",
