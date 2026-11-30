@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-11-29T13:32:48-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-11-30T07:33:56-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -1022,9 +1022,8 @@
         "Têxtil, couro e calçados",
         "Plásticos e química"
       ],
-      "inicio": "2027-04-01",
-      "fim": "2027-04-01",
-      "dataAprox": "Data de 2027 ainda não divulgada; costuma ocorrer em abril.",
+      "inicio": "2027-04-27",
+      "fim": "2027-04-30",
       "cidade": "Americana",
       "uf": "SP",
       "lat": -22.7392,
