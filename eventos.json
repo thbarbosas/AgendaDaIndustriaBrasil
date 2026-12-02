@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-01T13:33:47-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-12-02T07:32:08-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2018,6 +2018,46 @@
       "organizador": "NN Logística (David Semeghini)",
       "potencial": "Médio",
       "glp": "estaleiros e operadores portuários fluviais: oxicorte a GLP e empilhadeiras em terminais"
+    },
+    {
+      "id": "minas-lactea-2026",
+      "nome": "Minas Láctea 2026 – Expomaq e Expolac",
+      "tipo": "Congresso",
+      "segmentos": [
+        "Alimentos e bebidas"
+      ],
+      "inicio": "2026-07-14",
+      "fim": "2026-07-16",
+      "cidade": "Juiz de Fora",
+      "uf": "MG",
+      "local": "Epamig ILCT e FIEMG Expo Center Juiz de Fora",
+      "preco": "Exposições abertas; congresso com inscrição",
+      "gratuito": false,
+      "link": "https://minaslactea.com.br/",
+      "organizador": "Epamig – Instituto de Laticínios Cândido Tostes (ILCT)",
+      "potencial": "Alto",
+      "glp": "Laticínios usam muito calor em pasteurização, caldeiras, secagem de leite e cura de queijos: GLP substitui lenha e óleo.",
+      "lat": -21.7642,
+      "lon": -43.3503
+    },
+    {
+      "id": "samipa-2027",
+      "nome": "SAMIPA 2027 – Salão Mineiro da Proteína Animal",
+      "tipo": "Feira",
+      "segmentos": [
+        "Alimentos e bebidas"
+      ],
+      "inicio": "2027-06-24",
+      "fim": "2027-06-25",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "local": "Expominas",
+      "preco": "Consultar organizador",
+      "gratuito": false,
+      "link": "https://www.google.com/search?q=SAMIPA+2027+Sal%C3%A3o+Mineiro+da+Prote%C3%ADna+Animal",
+      "organizador": "AVIMIG e SINPAMIG, com apoio da FIEMG",
+      "potencial": "Alto",
+      "glp": "Frigoríficos e abatedouros usam calor em escaldagem, caldeiras e água quente; aviários usam GLP no aquecimento de pintinhos."
     }
   ]
 }
