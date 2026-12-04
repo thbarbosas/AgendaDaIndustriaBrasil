@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-04T07:32:22-03:00",
-    "turno": "manhã",
+    "atualizadoEm": "2026-12-04T13:37:48-03:00",
+    "turno": "tarde",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2058,6 +2058,44 @@
       "organizador": "AVIMIG e SINPAMIG, com apoio da FIEMG",
       "potencial": "Alto",
       "glp": "Frigoríficos e abatedouros usam calor em escaldagem, caldeiras e água quente; aviários usam GLP no aquecimento de pintinhos."
+    },
+    {
+      "id": "seafood-show-latin-america-2027",
+      "nome": "Seafood Show Latin America 2027",
+      "tipo": "Feira",
+      "segmentos": [
+        "Alimentos e bebidas"
+      ],
+      "inicio": "2027-10-19",
+      "fim": "2027-10-21",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "Distrito Anhembi",
+      "preco": "Credenciamento para profissionais do setor; confirme no site",
+      "gratuito": false,
+      "link": "https://www.seafoodshow.com.br/",
+      "organizador": "Francal Feiras",
+      "potencial": "Médio",
+      "glp": "Cozimento, defumação e fritura no processamento de pescados, além de food service."
+    },
+    {
+      "id": "wire-brasil-2027",
+      "nome": "wire Brasil 2027 – Feira de Arames, Cabos e Tecnologias Afins",
+      "tipo": "Feira",
+      "segmentos": [
+        "Metalmecânica e fundição"
+      ],
+      "inicio": "2027-10-27",
+      "fim": "2027-10-29",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "São Paulo Expo",
+      "preco": "Credenciamento para profissionais do setor; confirme com o organizador",
+      "gratuito": false,
+      "link": "https://www.google.com/search?q=wire+Brasil+2027+S%C3%A3o+Paulo+Expo",
+      "organizador": "Fiera Milano Brasil",
+      "potencial": "Médio",
+      "glp": "Fornos de recozimento e tratamento térmico de arames e aquecimento em linhas de trefilação."
     }
   ]
 }
