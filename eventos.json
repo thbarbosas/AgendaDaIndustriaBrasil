@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-05T13:31:46-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-12-06T07:31:37-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2096,6 +2096,65 @@
       "organizador": "Fiera Milano Brasil",
       "potencial": "Médio",
       "glp": "Fornos de recozimento e tratamento térmico de arames e aquecimento em linhas de trefilação."
+    },
+    {
+      "id": "expometal-vale-do-aco-2026",
+      "nome": "5ª Expometal – Feira Metalmecânica do Vale do Aço",
+      "tipo": "Feira",
+      "segmentos": [
+        "Metalmecânica e fundição"
+      ],
+      "inicio": "2026-09-28",
+      "fim": "2026-10-01",
+      "cidade": "Ipatinga",
+      "uf": "MG",
+      "local": "FIEMG Regional Vale do Aço, Av. Pedro Linhares Gomes, 5.431, Horto",
+      "preco": "Gratuito, com inscrição pelo Sympla",
+      "gratuito": true,
+      "link": "https://www.sympla.com.br/evento/5-expometal-feira-metalmecanica-do-vale-do-aco/3558408",
+      "organizador": "Sindimiva, Sebrae Minas, IEL, APL Metalmecânico e FIEMG Regional Vale do Aço",
+      "potencial": "Alto",
+      "glp": "Caldeirarias, usinagens e fornecedores da siderurgia usam fornos, tratamento térmico, corte e solda que podem rodar a GLP.",
+      "lat": -19.47,
+      "lon": -42.54
+    },
+    {
+      "id": "imersao-industria-fiemg-abr-2026",
+      "nome": "Imersão Indústria FIEMG 2026 (8ª edição)",
+      "tipo": "Encontro",
+      "segmentos": [
+        "Multissetorial"
+      ],
+      "inicio": "2026-04-23",
+      "fim": "2026-04-24",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "local": "BH Shopping",
+      "preco": "Consulte o organizador",
+      "gratuito": false,
+      "link": "https://www.fiemg.com.br/wp-content/uploads/2026/03/I1000225CG_IMERSAOINDUSTRIA26_1SEM_BOOKEXPOSITOR_V4.pdf",
+      "organizador": "FIEMG",
+      "potencial": "Relacionamento",
+      "glp": "Encontro de empresários e compradores da indústria mineira, bom para indicações de troca de lenha, óleo e diesel por GLP."
+    },
+    {
+      "id": "imersao-industria-fiemg-out-2026",
+      "nome": "Imersão Indústria FIEMG 2026 (9ª edição)",
+      "tipo": "Encontro",
+      "segmentos": [
+        "Multissetorial"
+      ],
+      "inicio": "2026-10-29",
+      "fim": "2026-10-30",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "local": "BH Shopping",
+      "preco": "Consulte o organizador",
+      "gratuito": false,
+      "link": "https://www.fiemg.com.br/wp-content/uploads/2026/09/BOOK_EXPOSITOR_IMERSAO.pdf",
+      "organizador": "FIEMG",
+      "potencial": "Relacionamento",
+      "glp": "Encontro de empresários e compradores da indústria mineira, bom para indicações de troca de lenha, óleo e diesel por GLP."
     }
   ]
 }
