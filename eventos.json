@@ -1,6 +1,6 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-06T07:31:37-03:00",
+    "atualizadoEm": "2026-12-08T07:31:34-03:00",
     "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
@@ -2155,6 +2155,25 @@
       "organizador": "FIEMG",
       "potencial": "Relacionamento",
       "glp": "Encontro de empresários e compradores da indústria mineira, bom para indicações de troca de lenha, óleo e diesel por GLP."
+    },
+    {
+      "id": "fce-pharma-cosmetique-2027",
+      "nome": "FCE Pharma e FCE Cosmetique 2027",
+      "tipo": "Feira",
+      "segmentos": [
+        "Plásticos e química"
+      ],
+      "inicio": "2027-06-08",
+      "fim": "2027-06-10",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "São Paulo Expo",
+      "preco": "Credenciamento gratuito para profissionais do setor (ainda não aberto); demais visitantes compram ingresso no Sympla",
+      "gratuito": false,
+      "link": "https://fcepharma.com.br",
+      "organizador": "NürnbergMesse Brasil",
+      "potencial": "Médio",
+      "glp": "fábricas de medicamentos e cosméticos: caldeiras de vapor, reatores aquecidos e secadores"
     }
   ]
 }
