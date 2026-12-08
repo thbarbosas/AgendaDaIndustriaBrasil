@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-08T07:31:34-03:00",
-    "turno": "manhã",
+    "atualizadoEm": "2026-12-08T13:31:39-03:00",
+    "turno": "tarde",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2174,6 +2174,25 @@
       "organizador": "NürnbergMesse Brasil",
       "potencial": "Médio",
       "glp": "fábricas de medicamentos e cosméticos: caldeiras de vapor, reatores aquecidos e secadores"
+    },
+    {
+      "id": "fruit-attraction-sao-paulo-2027",
+      "nome": "Fruit Attraction São Paulo 2027",
+      "tipo": "Feira",
+      "segmentos": [
+        "Alimentos e bebidas"
+      ],
+      "inicio": "2027-04-06",
+      "fim": "2027-04-08",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "Distrito Anhembi",
+      "preco": "Credenciamento para visitantes profissionais pelo site oficial",
+      "gratuito": false,
+      "link": "https://www.ifema.es/fruit-attraction-sao-paulo",
+      "organizador": "IFEMA MADRID e Fiera Milano Brasil",
+      "potencial": "Médio",
+      "glp": "Packing houses, câmaras de maturação e beneficiadores de frutas usam calor para secagem, desidratação e polpas; o GLP substitui lenha e diesel."
     }
   ]
 }
