@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-08T13:31:39-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-12-09T07:31:39-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2193,6 +2193,26 @@
       "organizador": "IFEMA MADRID e Fiera Milano Brasil",
       "potencial": "Médio",
       "glp": "Packing houses, câmaras de maturação e beneficiadores de frutas usam calor para secagem, desidratação e polpas; o GLP substitui lenha e diesel."
+    },
+    {
+      "id": "onecan-2027",
+      "nome": "OneCan – Metal Can Summit & Expo 2027",
+      "tipo": "Feira",
+      "segmentos": [
+        "Embalagens e gráfica",
+        "Metalmecânica e fundição"
+      ],
+      "inicio": "2027-04-06",
+      "fim": "2027-04-08",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "Distrito Anhembi",
+      "preco": "Credenciamento no site oficial",
+      "gratuito": false,
+      "link": "https://onecan.com.br/o-evento/",
+      "organizador": "Koelnmesse Brasil, com Abralatas, ABEAÇO e ABAS",
+      "potencial": "Médio",
+      "glp": "Fábricas de latas e tampas usam fornos de cura de verniz e secagem, onde o GLP substitui óleo ou eletricidade."
     }
   ]
 }
