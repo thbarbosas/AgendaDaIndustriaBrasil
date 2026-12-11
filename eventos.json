@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-11T07:32:25-03:00",
-    "turno": "manhã",
+    "atualizadoEm": "2026-12-11T13:32:22-03:00",
+    "turno": "tarde",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2255,6 +2255,25 @@
       "organizador": "Koelnmesse Brasil, com Abralatas, ABEAÇO e ABAS",
       "potencial": "Médio",
       "glp": "Fábricas de latas e tampas usam fornos de cura de verniz e secagem, onde o GLP substitui óleo ou eletricidade."
+    },
+    {
+      "id": "amazonas-oleo-gas-energia-2027",
+      "nome": "Amazonas Óleo, Gás & Energia 2027 – Expo & Conferência",
+      "tipo": "Feira",
+      "segmentos": [
+        "Energia e eficiência"
+      ],
+      "inicio": "2027-03-09",
+      "fim": "2027-03-11",
+      "cidade": "Manaus",
+      "uf": "AM",
+      "local": "Centro de Convenções Vasco Vasques",
+      "preco": "Consulte no site oficial",
+      "gratuito": false,
+      "link": "https://amazonasoleogasenergia.com.br/",
+      "organizador": "Sebrae Amazonas e Governo do Amazonas (SEMIG)",
+      "potencial": "Relacionamento",
+      "glp": "indústrias do Polo de Manaus e comunidades isoladas que dependem de diesel: GLP como alternativa térmica e de geração"
     }
   ]
 }
