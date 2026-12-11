@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-10T13:32:36-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-12-11T07:32:25-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -166,6 +166,28 @@
       "organizador": "Informa Markets",
       "potencial": "Médio",
       "glp": "Empilhadeiras a GLP em armazéns, centros de distribuição e terminais."
+    },
+    {
+      "id": "forum-sul-brasileiro-biogas-biometano-2026",
+      "nome": "8º Fórum Sul Brasileiro de Biogás e Biometano",
+      "tipo": "Congresso",
+      "segmentos": [
+        "Bioenergia e saneamento",
+        "Energia e eficiência"
+      ],
+      "inicio": "2026-04-14",
+      "fim": "2026-04-16",
+      "cidade": "Foz do Iguaçu",
+      "uf": "PR",
+      "local": "Bourbon Thermas Eco Resort Cataratas do Iguaçu",
+      "preco": "Consulte o organizador",
+      "gratuito": false,
+      "link": "https://www.google.com/search?q=F%C3%B3rum+Sul+Brasileiro+de+Biog%C3%A1s+e+Biometano+2026",
+      "organizador": "SBERA, com CIBiogás, Embrapa Suínos e Aves e UCS",
+      "potencial": "Médio",
+      "glp": "agroindústrias e granjas com biodigestor: GLP como reserva térmica para caldeiras, secadores e aquecimento quando falta biogás",
+      "lat": -25.55,
+      "lon": -54.59
     },
     {
       "id": "intermodal-south-america-2027",
@@ -1619,6 +1641,26 @@
       "organizador": "Fiera Milano Brasil",
       "potencial": "Médio",
       "glp": "fabricantes de tubos e conexões: tratamento térmico, solda, corte e empilhadeiras"
+    },
+    {
+      "id": "fenacam-2027",
+      "nome": "FENACAM 2027 – Feira Nacional do Camarão",
+      "tipo": "Feira",
+      "segmentos": [
+        "Alimentos e bebidas"
+      ],
+      "inicio": "2027-11-01",
+      "fim": "2027-11-01",
+      "cidade": "Natal",
+      "uf": "RN",
+      "local": "Centro de Convenções de Natal",
+      "preco": "Consulte o organizador",
+      "gratuito": false,
+      "link": "http://fenacam.com.br/",
+      "organizador": "ABCC – Associação Brasileira de Criadores de Camarão",
+      "potencial": "Médio",
+      "glp": "beneficiadoras de pescado e camarão: cozimento, caldeiras e secagem de ração a GLP",
+      "dataAprox": "Data de 2027 ainda não divulgada; costuma ocorrer em novembro."
     },
     {
       "id": "m-t-expo-2027",
