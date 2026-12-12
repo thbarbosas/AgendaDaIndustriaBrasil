@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-11T13:32:22-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-12-12T07:33:12-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2274,6 +2274,27 @@
       "organizador": "Sebrae Amazonas e Governo do Amazonas (SEMIG)",
       "potencial": "Relacionamento",
       "glp": "indústrias do Polo de Manaus e comunidades isoladas que dependem de diesel: GLP como alternativa térmica e de geração"
+    },
+    {
+      "id": "macae-energy-2027",
+      "nome": "Macaé Energy 2027",
+      "tipo": "Feira",
+      "segmentos": [
+        "Energia e eficiência"
+      ],
+      "inicio": "2027-03-16",
+      "fim": "2027-03-18",
+      "cidade": "Macaé",
+      "uf": "RJ",
+      "local": "Centro de Convenções Jornalista Roberto Marinho",
+      "preco": "Consulte no site oficial",
+      "gratuito": false,
+      "link": "https://www.google.com/search?q=Maca%C3%A9+Energy+2027",
+      "organizador": "Grupo Open Brasil, com organização da Firjan e apoio da Prefeitura de Macaé",
+      "potencial": "Relacionamento",
+      "glp": "cadeia de petróleo, gás e energia do Norte Fluminense: parcerias e indústrias que trocam óleo e diesel",
+      "lat": -22.3768,
+      "lon": -41.7869
     }
   ]
 }
