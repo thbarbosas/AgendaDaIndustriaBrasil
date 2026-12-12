@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-12T07:33:12-03:00",
-    "turno": "manhã",
+    "atualizadoEm": "2026-12-12T13:37:34-03:00",
+    "turno": "tarde",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2295,6 +2295,44 @@
       "glp": "cadeia de petróleo, gás e energia do Norte Fluminense: parcerias e indústrias que trocam óleo e diesel",
       "lat": -22.3768,
       "lon": -41.7869
+    },
+    {
+      "id": "brasil-brau-2026",
+      "nome": "Brasil Brau 2026 – Feira Internacional de Tecnologia em Cerveja",
+      "tipo": "Feira",
+      "segmentos": [
+        "Alimentos e bebidas"
+      ],
+      "inicio": "2026-06-09",
+      "fim": "2026-06-11",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "São Paulo Expo",
+      "preco": "Consulte o organizador",
+      "gratuito": false,
+      "link": "https://brasilbrau.com/",
+      "organizador": "GL events Exhibitions",
+      "potencial": "Alto",
+      "glp": "Cervejarias usam calor na brassagem, fervura do mosto, caldeiras e pasteurização: GLP substitui lenha e óleo."
+    },
+    {
+      "id": "expocachaca-2026",
+      "nome": "Expocachaça 2026 (35ª edição)",
+      "tipo": "Feira",
+      "segmentos": [
+        "Alimentos e bebidas"
+      ],
+      "inicio": "2026-08-06",
+      "fim": "2026-08-08",
+      "cidade": "Belo Horizonte",
+      "uf": "MG",
+      "local": "Center Minas Expo",
+      "preco": "Consulte o organizador",
+      "gratuito": false,
+      "link": "https://www.expocachaca.com.br/",
+      "organizador": "Expocachaça",
+      "potencial": "Alto",
+      "glp": "Alambiques e destilarias aquecem caldeiras e destiladores: GLP substitui lenha com queima limpa e controle de temperatura."
     }
   ]
 }
