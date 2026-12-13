@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-13T07:32:52-03:00",
-    "turno": "manhã",
+    "atualizadoEm": "2026-12-13T13:33:06-03:00",
+    "turno": "tarde",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2354,6 +2354,65 @@
       "organizador": "ABCERAM – Associação Brasileira de Cerâmica",
       "potencial": "Médio",
       "glp": "técnicos e gestores da indústria cerâmica: queima em fornos e secadores, com troca de lenha e óleo por GLP"
+    },
+    {
+      "id": "enova-2027",
+      "nome": "ENOVA 2027 – Feira de Tecnologia, Mobilidade Sustentável e Eficiência Energética",
+      "tipo": "Feira",
+      "segmentos": [
+        "Energia e eficiência",
+        "Metalmecânica e fundição"
+      ],
+      "inicio": "2027-04-07",
+      "fim": "2027-04-09",
+      "cidade": "Caxias do Sul",
+      "uf": "RS",
+      "local": "Centro de Eventos do Parque da Festa da Uva",
+      "preco": "Consulte no site oficial",
+      "gratuito": false,
+      "link": "https://enovafeira.com.br",
+      "organizador": "Simecs, com Sebrae-RS",
+      "potencial": "Alto",
+      "glp": "metalmecânica da Serra Gaúcha buscando descarbonizar: GLP em fornos, tratamento térmico e pintura no lugar de óleo e lenha"
+    },
+    {
+      "id": "arena-negocio-simmmeb-2027",
+      "nome": "Arena Negócio 2027 – Feira Multissetorial Eletrometalmecânica",
+      "tipo": "Feira",
+      "segmentos": [
+        "Metalmecânica e fundição",
+        "Multissetorial"
+      ],
+      "inicio": "2027-07-22",
+      "fim": "2027-07-23",
+      "cidade": "Blumenau",
+      "uf": "SC",
+      "local": "Vila Germânica (Setor 1)",
+      "preco": "Consulte o organizador",
+      "gratuito": false,
+      "link": "https://simmmeb.fiesc.com.br",
+      "organizador": "Central de Negócios SIMMMEB",
+      "potencial": "Médio",
+      "glp": "usinagem, fundição e metalurgia do Vale do Itajaí: fornos, oxicorte e estufas de pintura a GLP"
+    },
+    {
+      "id": "transporte-do-futuro-2027",
+      "nome": "Transporte do Futuro 2027",
+      "tipo": "Encontro",
+      "segmentos": [
+        "Logística e empilhadeiras"
+      ],
+      "inicio": "2027-05-05",
+      "fim": "2027-05-06",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "local": "Expo Center Norte",
+      "preco": "Ingressos pagos; vendas a partir de janeiro de 2027",
+      "gratuito": false,
+      "link": "https://transp-fut2027.transportedofuturo.com.br/",
+      "organizador": "MundoLogística",
+      "potencial": "Relacionamento",
+      "glp": "transportadoras e embarcadores com armazéns: empilhadeiras a GLP nos CDs"
     }
   ]
 }
