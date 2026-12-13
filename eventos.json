@@ -1,7 +1,7 @@
 {
   "meta": {
-    "atualizadoEm": "2026-12-12T13:37:34-03:00",
-    "turno": "tarde",
+    "atualizadoEm": "2026-12-13T07:32:52-03:00",
+    "turno": "manhã",
     "agenda": "Atualização automática às 7h31 e às 13h31 (horário de Brasília)",
     "observacao": "Datas e locais conforme sites oficiais, organizadores e imprensa especializada. Onde o site oficial não foi confirmado, o botão abre uma busca. O potencial de GLP é uma leitura comercial do perfil de público de cada feira. Confirme sempre antes de se programar."
   },
@@ -2333,6 +2333,27 @@
       "organizador": "Expocachaça",
       "potencial": "Alto",
       "glp": "Alambiques e destilarias aquecem caldeiras e destiladores: GLP substitui lenha com queima limpa e controle de temperatura."
+    },
+    {
+      "id": "cbc-2026",
+      "nome": "70º Congresso Brasileiro de Cerâmica (CBC) e 6º Congresso Iberoamericano de Cerâmica",
+      "tipo": "Congresso",
+      "segmentos": [
+        "Cerâmica e vidro"
+      ],
+      "inicio": "2026-06-07",
+      "fim": "2026-06-10",
+      "cidade": "Foz do Iguaçu",
+      "uf": "PR",
+      "lat": -25.5469,
+      "lon": -54.5882,
+      "local": "Wish Foz do Iguaçu Resort",
+      "preco": "Inscrição paga; consulte a ABCERAM",
+      "gratuito": false,
+      "link": "https://www.google.com/search?q=70%C2%BA+Congresso+Brasileiro+de+Cer%C3%A2mica+2026+Foz+do+Igua%C3%A7u",
+      "organizador": "ABCERAM – Associação Brasileira de Cerâmica",
+      "potencial": "Médio",
+      "glp": "técnicos e gestores da indústria cerâmica: queima em fornos e secadores, com troca de lenha e óleo por GLP"
     }
   ]
 }
