@@ -1,7 +1,7 @@
-# Graph Report - agendadaindustriabrasil  (2026-12-08)
+# Graph Report - AgendaDaIndustriaBrasil  (2026-12-14)
 
 ## Corpus Check
-- 5 files · ~12,708 words
+- 5 files · ~13,518 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 2)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `74d8912f`
+- Built from commit: `540bb023`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
